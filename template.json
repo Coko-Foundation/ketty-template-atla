@@ -5,12 +5,6 @@
   "license": "MIT",
   "platform": "ketida",
   "target": {
-    // "pagedjs": [
-    //   {
-    //     "trimSize": "6x9",
-    //     "file": "atla-us-trade.css"
-    //   }
-    // ],
     "epub": {
       "file": "atla-epub.css"
     }
