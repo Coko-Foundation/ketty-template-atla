@@ -5,6 +5,7 @@
   "license": "MIT",
   "platform": "ketida",
   "target": {
+    "pagedjs":[],
     "epub": {
       "file": "atla-epub.css"
     }
