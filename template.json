@@ -4,6 +4,7 @@
   "author": "Atla Open Press",
   "license": "MIT",
   "platform": "ketida",
+  "thumbnailFile": "",
   "target": {
     "pagedjs":[],
     "epub": {
